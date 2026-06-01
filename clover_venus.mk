@@ -22,6 +22,9 @@ TARGET_ENABLE_BLUR := true
 WITH_GMS := true
 TARGET_BOOT_ANIMATION_RES := 1440
 
+# Signing Keys
+-include vendor/lineage-priv/keys/keys.mk
+
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
