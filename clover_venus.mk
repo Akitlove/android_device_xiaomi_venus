@@ -21,6 +21,9 @@ CLOVER_MAINTAINER := Akitlove
 TARGET_ENABLE_BLUR := true
 WITH_GMS := true
 TARGET_BOOT_ANIMATION_RES := 1440
+TARGET_INCLUDE_PIXEL_LAUNCHER := false
+TARGET_SUPPORTS_QUICK_TAP := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
 
 # Signing Keys
 -include vendor/lineage-priv/keys/keys.mk
